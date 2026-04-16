@@ -190,5 +190,37 @@ beta1        → deleted successfully
 
 ---
 
+## How to Run
+
+### Prerequisites
+
+- A C++17-compatible compiler (g++, clang++, MSVC)
+
+### Compile
+
+```bash
+g++ -std=c++17 -o task1 TASK1.cpp
+```
+
+### Run
+
+```bash
+./task1
+```
+
+The `main()` function runs two built-in test cases automatically and prints all output to `stdout`.
+
+---
+
+## Project Structure
+
+```
+.
+├── TASK1.cpp          # Complete implementation and test cases
+└── README_TASK1.md    # This file
+```
+
+---
+
 > **Course:** IC253 — Data Structures & Algorithms  
 > **Author:** Daksh Rathi

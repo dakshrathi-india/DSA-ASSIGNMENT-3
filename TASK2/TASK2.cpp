@@ -61,8 +61,11 @@ class ExpressionTree{
 
         //used to find the precedence of operator
         int precedenceOp(char c){
+            //lower precedence
             if (c == '+' || c == '-')
                 return 1;
+
+            //higher precedence
             if (c == '*' || c == '/')
                 return 2;
             
@@ -769,7 +772,7 @@ int main(){
     cout << "Total Nodes   : " << counts4[0] << endl;
     cout << "Internal Nodes: " << counts4[1] << endl;
     cout << "Leaf Nodes    : " << counts4[2] << endl;
-    
+
 
     return 0;
 }
